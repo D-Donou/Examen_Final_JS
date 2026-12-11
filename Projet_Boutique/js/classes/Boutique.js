@@ -11,11 +11,11 @@ export class Boutique{
         this.jeux.splice(index, 1)
     }
 
-    afficherJeu() {
+    afficherJeux() {
         return this.jeux
     }
 
-    nombreJeu() {
+    nombreJeux() {
         return this.jeux.length
     }
 }

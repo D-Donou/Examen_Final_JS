@@ -6,8 +6,9 @@ import {calculerReduction, verifierPrix} from "./js/fonctions/fonctions.js"
 const boutique = new Boutique();
 jeux.forEach(jeu => {
     let nouveauJeu = new Jeu(jeu.nom, jeu.prix, jeu.categorie)
-    Boutique.ajouterJeu(nouveauJeu)
+    boutique.ajouterJeu(nouveauJeu)
 })
+
 
 //  Création des cards
 
@@ -16,7 +17,7 @@ const liste = document.getElementById("liste-jeux");
 function afficherJeux(listeJeu){
     liste.innerHTML = "";
     listeJeu.forEach((jeu) => {
-        liste.innerHTML += "<div class='carte-film'>" +
+        liste.innerHTML += "<div class='carte-jeu'>" +
         "<h2>" + jeu.nom + "</h2>" +
         "<p>Prix : " + jeu.prix +"€</p>"+
         "<p>Genre : " + jeu.categorie + "</p>" +
@@ -27,15 +28,19 @@ function afficherJeux(listeJeu){
 
     // Compteur de films
     const compteur = document.getElementById("chiffre");
-    compteur.textContent = boutique.nombreJeu();
+    compteur.textContent = boutique.nombreJeux();
 
     // Bouton Supprimer
     const btnSupprimer = document.querySelectorAll(".supprimer");
     btnSupprimer.forEach((btn, index) => {
         btn.addEventListener("click", () => {
             boutique.supprimerJeu(index)
-            afficherListe(boutique.afficherJeu())
+            afficherListe(boutique.afficherJeux())
         });
     });
 }
+
+// Afficher les cards
+afficherJeux(boutique.afficherJeux())
+
 
