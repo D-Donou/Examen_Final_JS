@@ -103,3 +103,5 @@ champRecherche.addEventListener("input", () => {
 })
 
 
+// Filtre croissant
+
