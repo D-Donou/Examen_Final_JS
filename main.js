@@ -76,18 +76,20 @@ btnAfficherJeuCher.onclick = function(){
 
 // Afficher les jeux dont le prix est supérieur à 60 €
 
-const borderCard = document.querySelectorAll(".carte-jeu");
-borderCard.forEach( (carte) => {
-    const carte = boutique.jeux().find(jeu => jeu.prix >60)
-    if(Jeu.prix> 60){
-        jeuCher.classList.add("jeuCher");
-    }
-})
+// const borderCard = document.querySelectorAll(".carte-jeu");
+// borderCard.forEach( (carte) => {
+//     const carte = boutique.jeux().find(jeu => jeu.prix >60)
+//     if(Jeu.prix> 60){
+//         jeuCher.classList.add("jeuCher");
+//     }
+// })
 
 // Filtre par genre
-const selectFiltreGenre = document.getElementById("filtreGenre")
-selectFiltreGenre.addEventListener("change", ()=>{
-    const genre = selectFiltreGenre.value;
-    const filtreParGenre = cinema.afficherFilms().filter(film => film.genre === genre)
-    afficherListe(filtreParGenre)
+const selectFiltreCategorie = document.getElementById("filtreCategorie")
+selectFiltreCategorie.addEventListener("change", ()=>{
+    const categorie = selectFiltreCategorie.value;
+    const filtreParCategorie = boutique.afficherJeux().filter(jeu => jeu.categorie === categorie)
+    afficherJeux(filtreParCategorie)
 })
+
+
