@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Ma Boutique Gaming</h1>
+    <p id="compteur">Nombre de jeux : <span id="chiffre">0</span></p>
+
+    <form action="" method="get" class="formulaire">
+        <input type="text" id="nom" placeholder="Nom du jeu">
+
+        <input type="number" name="prix" id="prix" placeholder="Prix">
+
+        <select name="genre" id="categorie">
+            <option value="action">Action</option>
+            <option value="Rpg">Rpg</option>
+            <option value="Sport">Sport</option>
+            <option value="survie">Survie</option>
+        </select>
+        <button type="submit" name="" id="ajouter">Ajouter un jeu</button>
+    </form>
+
+    <div id="liste-jeux"></div>
+
+    <script type="module" src="./main.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+#liste-jeux {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+    max-width: 1400px;
+}
+
+.carte-jeu {
+    background: linear-gradient(145deg, #292929, #1B1B1B);
+    border: 1px solid #383838;
+    border-radius: 12px;
+    padding: 24px;
+    min-height: 180px;
+    transition: transform 0.25s, border-color 0.25s;
+}
