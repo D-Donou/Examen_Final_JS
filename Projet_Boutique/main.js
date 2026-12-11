@@ -9,31 +9,32 @@ jeux.forEach(jeu => {
     Boutique.ajouterJeu(nouveauJeu)
 })
 
+//  Création des cards
+
 const liste = document.getElementById("liste-jeux");
 
-function afficherListe(listeFilm){
+function afficherListe(listeJeu){
     liste.innerHTML = "";
-    listeFilm.forEach((film) => {
+    listeJeu.forEach((jeu) => {
         liste.innerHTML += "<div class='carte-film'>" +
-        "<h2>" + film.titre + "</h2>" +
-        "<p>Duree : " + film.duree + " min</p>"+
-        "<p>Prix : " + film.prix +"€ → "+ calculerPromo(film.prix) + "€</p>"+
-        "<p>Genre : " + film.genre + "</p>" +
-        "<p class='badge'>" + verifierDuree(film.duree) + "</p>" +
+        "<h2>" + jeu.nom + "</h2>" +
+        "<p>Prix : " + jeu.prix +"€</p>"+
+        "<p>Genre : " + jeu.categorie + "</p>" +
+        "<p>" + verifierPrix(jeu.prix) + "</p>" +
         "<button class='supprimer'>Supprimer</button>" +
-        "</div>"; 
+        "</div>";
     });
 
     // Compteur de films
     const compteur = document.getElementById("chiffre");
-    compteur.textContent = cinema.nombreFilms();
+    compteur.textContent = boutique.nombreJeu();
 
     // Bouton Supprimer
     const btnSupprimer = document.querySelectorAll(".supprimer");
     btnSupprimer.forEach((btn, index) => {
         btn.addEventListener("click", () => {
             cinema.supprimerFilm(index)
-            afficherListe(cinema.afficherFilms())
+            afficherListe(boutique.afficherJeu())
         });
     });
 }
