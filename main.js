@@ -76,13 +76,14 @@ btnAfficherJeuCher.onclick = function(){
 
 // Afficher les jeux dont le prix est supérieur à 60 €
 
-// const borderCard = document.querySelectorAll(".carte-jeu");
-// borderCard.forEach( (carte) => {
-//     const carte = boutique.jeux().find(jeu => jeu.prix >60)
-//     if(Jeu.prix> 60){
-//         jeuCher.classList.add("jeuCher");
-//     }
-// })
+const borderCard = document.querySelectorAll(".carte-jeu");
+borderCard.forEach( (carte,index) => {
+    const jeu = boutique.afficherJeux()[index]
+    if(jeu.prix> 60){
+        carte.classList.add("jeuCher");
+    }
+})
+
 
 // Filtre par genre
 const selectFiltreCategorie = document.getElementById("filtreCategorie")
