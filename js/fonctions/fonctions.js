@@ -1,6 +1,6 @@
 export function calculerReduction(prix){
     if(prix > 60){
-        prix -= prix * 0.6;
+        prix -= prix * 0.1;
     }
     return prix
 }
