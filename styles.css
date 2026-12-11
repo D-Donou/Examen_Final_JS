@@ -7,7 +7,7 @@
 body {
     font-family: Arial, sans-serif;
     background: #141414;
-    color: #fff;
+    color: white;
     padding: 40px 6%;
 }
 
@@ -19,6 +19,7 @@ h1 {
 
 
 /* FORMULAIRE */
+
 .formulaire {
     max-width: 600px;
     margin: 0 auto 55px;
@@ -43,10 +44,6 @@ h1 {
 
 input::placeholder {
     color: gold;
-}
-
-#recherche::placeholder{
-    color: black;
 }
 
 .formulaire #ajouter {
@@ -90,4 +87,28 @@ input::placeholder {
     border-color: #E50914;
     font-weight: bold;
     border-width: 2px;
+}
+
+
+/* FILTRES */
+
+.filtres{
+    margin: 3rem 0;
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+}
+
+.filtres button,
+.filtres input,
+.filtres select {
+    padding: 10px 30px;
+    border-radius: 10px;
+    border: none;
+    background: #181818;
+    color: white;
+}
+
+#recherche::placeholder{
+    color: white;
 }
