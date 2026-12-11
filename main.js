@@ -104,4 +104,20 @@ champRecherche.addEventListener("input", () => {
 
 
 // Filtre croissant
+const btnFiltreCroissant = document.getElementById("prixCroissant");
+btnFiltreCroissant.onclick =function(){
+    console.log("clic");
+    const jeuPrix = afficherJeux().forEach(jeu => {
+        jeu.prix
+    });
+    console.log(jeuPrix);
+    
+    const jeuCroissant = boutique.afficherJeux().sort(function(a, b){return a - b})
+    console.log(jeuCroissant);
+    
+    // const jeu = boutique.afficherJeux()[index]
+    // afficherJeux(jeuCroissant)
+}
+
+
 
