@@ -93,3 +93,12 @@ selectFiltreCategorie.addEventListener("change", ()=>{
 })
 
 
+// Filtre par titre
+const champRecherche = document.getElementById("recherche");
+champRecherche.addEventListener("input", () => {
+    const texte = champRecherche.value.toLowerCase();
+    const resultat = boutique.afficherJeux().filter(jeu => jeu.nom.toLowerCase().includes(texte));
+    afficherJeux(resultat);
+})
+
+

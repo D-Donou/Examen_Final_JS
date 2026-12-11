@@ -45,6 +45,10 @@ input::placeholder {
     color: gold;
 }
 
+#recherche::placeholder{
+    color: black;
+}
+
 .formulaire #ajouter {
     padding: 13px;
     border: none;
@@ -57,12 +61,16 @@ input::placeholder {
 }
 
 
+/* LISTE DES JEUX */
+
 #liste-jeux {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 24px;
     width: auto;
 }
+
+/* CARTES */
 
 .carte-jeu {
     background: linear-gradient(145deg, #292929, #1B1B1B);
