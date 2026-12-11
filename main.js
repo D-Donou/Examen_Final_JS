@@ -65,3 +65,13 @@ formulaire.addEventListener("submit", (event)=>{
     }
     afficherJeux(boutique.afficherJeux())
 })
+
+
+// Filtre jeux cher
+
+const btnAfficherJeuCher= document.getElementById("filtreJeuCher")
+btnAfficherJeuCher.onclick = function(){
+    const jeuxCher = boutique.afficherJeux().filter(jeu => jeu.prix > 60);
+    afficherJeux(jeuxCher)
+
+}
