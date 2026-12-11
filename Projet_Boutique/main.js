@@ -35,12 +35,33 @@ function afficherJeux(listeJeu){
     btnSupprimer.forEach((btn, index) => {
         btn.addEventListener("click", () => {
             boutique.supprimerJeu(index)
-            afficherListe(boutique.afficherJeux())
+            afficherJeux(boutique.afficherJeux())
         });
     });
 }
+
 
 // Afficher les cards
 afficherJeux(boutique.afficherJeux())
 
 
+// Récupération des données du formulaire
+
+const formulaire = document.querySelector(".formulaire");
+
+formulaire.addEventListener("submit", (event)=>{
+    event.preventDefault();
+    const nom = document.getElementById("nom").value;
+    const prix = Number(document.getElementById("prix").value);
+    const categorie = document.getElementById("categorie").value;
+    
+    if (nom === "" || prix == 0 || categorie === "") {
+        alert("Remplissez tous les champs")
+    }else if(boutique.afficherJeux().find(jeu => jeu.nom == nom)){
+        alert("Le jeu existe déjà")
+    }else{
+        let jeu = new Jeu(nom, prix, categorie);
+    boutique.ajouterJeu(jeu);
+    }
+    afficherJeux(boutique.afficherJeux())
+})
