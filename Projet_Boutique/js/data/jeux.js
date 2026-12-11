@@ -1,5 +1,4 @@
 
-
 export let jeux = [
     { nom: "GTA VI", prix: 90, categorie:"Action"},
     { nom: "Minecraft", prix: 50, categorie:"Survie"},
