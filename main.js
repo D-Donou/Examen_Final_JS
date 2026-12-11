@@ -55,9 +55,7 @@ formulaire.addEventListener("submit", (event)=>{
     const prix = Number(document.getElementById("prix").value);
     const categorie = document.getElementById("categorie").value;
     
-    if (nom === "" || prix == 0 || categorie === "") {
-        alert("Remplissez tous les champs")
-    }else if(boutique.afficherJeux().find(jeu => jeu.nom == nom)){
+    if(boutique.afficherJeux().find(jeu => jeu.nom == nom)){
         alert("Le jeu existe déjà")
     }else{
         let jeu = new Jeu(nom, prix, categorie);
@@ -73,5 +71,23 @@ const btnAfficherJeuCher= document.getElementById("filtreJeuCher")
 btnAfficherJeuCher.onclick = function(){
     const jeuxCher = boutique.afficherJeux().filter(jeu => jeu.prix > 60);
     afficherJeux(jeuxCher)
-
 }
+
+
+// Afficher les jeux dont le prix est supérieur à 60 €
+
+const borderCard = document.querySelectorAll(".carte-jeu");
+borderCard.forEach( (carte) => {
+    const carte = boutique.jeux().find(jeu => jeu.prix >60)
+    if(Jeu.prix> 60){
+        jeuCher.classList.add("jeuCher");
+    }
+})
+
+// Filtre par genre
+const selectFiltreGenre = document.getElementById("filtreGenre")
+selectFiltreGenre.addEventListener("change", ()=>{
+    const genre = selectFiltreGenre.value;
+    const filtreParGenre = cinema.afficherFilms().filter(film => film.genre === genre)
+    afficherListe(filtreParGenre)
+})
