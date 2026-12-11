@@ -8,10 +8,11 @@ body {
     font-family: Arial, sans-serif;
     background: #141414;
     color: white;
-    padding: 40px 6%;
+    margin: 2rem 8rem;
 }
 
 h1 {
+    text-align: center;
     color: gold;
     font-size: 2.5rem;
     margin-bottom: 35px;
@@ -70,6 +71,9 @@ input::placeholder {
 /* CARTES */
 
 .carte-jeu {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
     background: linear-gradient(145deg, #292929, #1B1B1B);
     border: 1px solid #383838;
     border-radius: 12px;
@@ -82,11 +86,18 @@ input::placeholder {
     border-color: gold;
 }
 
+.supprimer{
+    padding: 10px;
+    background-color: #E50914;
+    border: none;
+    border-radius: 50px;
+}
+
+
 /* Ajout d'une classe dans Js */
 
 .jeuCher{
     border-color: #E50914;
-    font-weight: bold;
     border-width: 2px;
 }
 
